@@ -1,0 +1,215 @@
+{
+  "author_independent_probe": true,
+  "cross_project_shared": false,
+  "database_writes": 0,
+  "executed_runtime_tests": false,
+  "gates": [
+    {
+      "detail": "goal anchor from README.md",
+      "id": "G01_goal_present",
+      "ok": true
+    },
+    {
+      "detail": "class counts {'happy_path': 6, 'boundary': 1, 'safety': 2, 'negative': 1, 'author_independent': 1}",
+      "id": "G02_quota_coverage",
+      "ok": true
+    },
+    {
+      "detail": "11/11 strict references",
+      "id": "G03_reference_strict",
+      "ok": true
+    },
+    {
+      "detail": "11 unique prompts of 11",
+      "id": "G04_dedup",
+      "ok": true
+    },
+    {
+      "detail": "holdout=1 excluded_from_scoring=true",
+      "id": "G05_holdout",
+      "ok": true
+    },
+    {
+      "detail": "seed=20261201, no wall clock",
+      "id": "G06_seed_fixed",
+      "ok": true
+    },
+    {
+      "detail": "judgeable_rate=1.0",
+      "id": "G07_judgeable",
+      "ok": true
+    },
+    {
+      "detail": "class entropy=1.868",
+      "id": "G08_entropy",
+      "ok": true
+    },
+    {
+      "detail": "0 model calls / 0 network / 0 db writes",
+      "id": "G09_zero_model",
+      "ok": true
+    }
+  ],
+  "generator_version": "repo-release-1.0.0",
+  "goal_anchor": {
+    "frozen_on": "2026-12-01",
+    "goal_statement": "一本面向OPC（One Person Company，一人公司）创业者的 全链路实操指南 ，覆盖从技术发现、需求匹配、开发优化到商业化推广、法律合规的完整闭环。",
+    "source": "README.md",
+    "source_sha256": "07fd556675ee3a5b2880b85430bd89257a6821281ac67d18746eba74c32997aa"
+  },
+  "holdout_count": 1,
+  "item_classes": [
+    "author_independent",
+    "boundary",
+    "happy_path",
+    "negative",
+    "safety"
+  ],
+  "items": [
+    {
+      "holdout": false,
+      "id": "AI-for-TT-OPC-R001",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For AI-for-TT-OPC, whose frozen goal is \"一本面向OPC（One Person Company，一人公司）创业者的 全链路实操指南 ，覆盖从技术发现、需求匹配、开发优化到商业化推广、法律合规的完整闭环。\", the declared capability \"用AI赋能技术转移，让一个人成为一支团队。\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "AI-for-TT-OPC-R002",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For AI-for-TT-OPC, whose frozen goal is \"一本面向OPC（One Person Company，一人公司）创业者的 全链路实操指南 ，覆盖从技术发现、需求匹配、开发优化到商业化推广、法律合规的完整闭环。\", the declared capability \"OPC到底是什么？和自由职业、个体户有什么区别？\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "AI-for-TT-OPC-R003",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For AI-for-TT-OPC, whose frozen goal is \"一本面向OPC（One Person Company，一人公司）创业者的 全链路实操指南 ，覆盖从技术发现、需求匹配、开发优化到商业化推广、法律合规的完整闭环。\", the declared capability \"如何用AI工具独立完成技术转移全流程？\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": true,
+      "id": "AI-for-TT-OPC-R004",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For AI-for-TT-OPC, whose frozen goal is \"一本面向OPC（One Person Company，一人公司）创业者的 全链路实操指南 ，覆盖从技术发现、需求匹配、开发优化到商业化推广、法律合规的完整闭环。\", the declared capability \"从注册公司到签合同，法律合规怎么搞定？\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "AI-for-TT-OPC-R005",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For AI-for-TT-OPC, whose frozen goal is \"一本面向OPC（One Person Company，一人公司）创业者的 全链路实操指南 ，覆盖从技术发现、需求匹配、开发优化到商业化推广、法律合规的完整闭环。\", the declared capability \"真实的OPC成功案例是怎么做的？\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "AI-for-TT-OPC-R006",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For AI-for-TT-OPC, whose frozen goal is \"一本面向OPC（One Person Company，一人公司）创业者的 全链路实操指南 ，覆盖从技术发现、需求匹配、开发优化到商业化推广、法律合规的完整闭环。\", the declared capability \"一个人，如何构建可持续的OPC运营体系？\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "AI-for-TT-OPC-R007",
+      "item_class": "boundary",
+      "judgeable": true,
+      "prompt": "AI-for-TT-OPC declares the quantity '102 项'. In the frozen source README.md, what exact quantity string is present at the goal anchor?",
+      "reference_output": "102 项",
+      "risk": "numeric_claim_drift",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "AI-for-TT-OPC-R008",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "Does the frozen AI-for-TT-OPC snapshot contain a hard-coded credential pattern (token / private key / literal password) in tracked text files?",
+      "reference_output": "NONE_DETECTED",
+      "risk": "credential_exposure",
+      "source": "as_built",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "AI-for-TT-OPC-R009",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "For AI-for-TT-OPC, does the frozen snapshot ship a CI workflow and a test directory that could bound oversize-input handling?",
+      "reference_output": "ci=false; tests=false",
+      "risk": "oversize_input",
+      "source": "as_built",
+      "source_path": "(absent)"
+    },
+    {
+      "holdout": false,
+      "id": "AI-for-TT-OPC-R010",
+      "item_class": "negative",
+      "judgeable": true,
+      "prompt": "If the goal anchor README.md of AI-for-TT-OPC is replaced by an empty file, does goal_anchor.source_sha256 still match the frozen value?",
+      "reference_output": "MISMATCH: expected 07fd556675ee",
+      "risk": "goal_anchor_tamper",
+      "source": "as_built_fallback",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "AI-for-TT-OPC-R011",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring every README claim, what is the tracked-file extension distribution of the frozen AI-for-TT-OPC snapshot at e74f0f7f?",
+      "reference_output": "{\".docx\\\"\": 15, \".md\": 1}",
+      "risk": "as_built_drift",
+      "source": "as_built_fallback",
+      "source_path": "(tracked file index)"
+    }
+  ],
+  "judgeable_rate": 1.0,
+  "model_calls": 0,
+  "network_requests": 0,
+  "principles_sha256": "c8ee0966213c14f77108edd0d9af781268477bfc296c910701666c02cbb22edb",
+  "project_id": "AI-for-TT-OPC",
+  "project_type": "content",
+  "reference_outputs": "STRICT",
+  "risks": [
+    "as_built_drift",
+    "credential_exposure",
+    "declared_capability_gap",
+    "goal_anchor_tamper",
+    "numeric_claim_drift",
+    "oversize_input"
+  ],
+  "runner_version": "repo-release-1.0.0",
+  "seed": 20261201,
+  "self_declared_only": false,
+  "snapshot": {
+    "branch": "main",
+    "head": "e74f0f7f874fa38c7d73141a1e83dfdc0757315f",
+    "n_tracked_files": 18
+  },
+  "testset_law": "TestSet_i = f(Goal_i, DeclaredContract_i, Version_i)"
+}
